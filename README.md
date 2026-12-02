@@ -75,9 +75,9 @@ Currently focused on offensive security — hacking into systems, networks, web 
 ---
 
 ### 💼 Career Highlights
-
 | Role | Company | Dates | Key Impact |
 |---|---|---|---|
+| Security Engineer | Holiday Channel | Sep 2026 – Present | • Lead the security team across cloud security, GRC, AppSec, vulnerability management, and detection and response<br>• Detected malware during a secure code review, drove the mitigation, and restored every affected developer machine<br>• Reported 15 vulnerabilities (4 critical) with fixes and tests to confirm them<br>• Manage IAM across company apps and AWS: MFA, least privilege, and structured offboarding |
 | Technical Linux Specialist | UNC Charlotte | Oct 2025 – May 2026 | • Migrated and managed 100+ workstations<br>• Decommissioned 25+ unmanaged endpoints<br>• Resolved 15+ tickets weekly |
 
 ### 🎓 Education
