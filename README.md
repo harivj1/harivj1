@@ -18,7 +18,6 @@ I'm currently interning as a **Security Engineer**, and previously worked as a *
 Currently focused on offensive security — hacking into systems, networks, web apps, and Active Directory (ethically), finding real weaknesses and helping develop defense mechanisms before they become real breaches.
 
 🔭 Currently working toward **OSCP**
-🌱 Also exploring KLCP and OSWP as part of a broader certification roadmap
 💬 Open to Penetration Tester and Security Engineer roles
 📫 Reach out via [LinkedIn](https://www.linkedin.com/in/hariharan-vijay-iswaran-/)
 
